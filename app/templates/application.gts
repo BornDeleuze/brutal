@@ -16,7 +16,7 @@ import Nav from '../components/nav';
     <Nav />
     <Hero />
     <About />
-    <WhatIDo />
+    {{!-- <WhatIDo /> --}}
     <SelectedWork />
     <Photography />
     <Skills />
