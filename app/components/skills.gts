@@ -4,8 +4,8 @@ export default class Skills extends Component {
   <template>
     <section class="section">
       <div class="section__inner">
-        <p class="label">Skills</p>
-        <h2 class="skills__heading">What I know.</h2>
+        <p class="label">Tools & Practice</p>
+        <h2 class="skills__heading">Working knowledge.</h2>
         <div class="skills__grid">
 
           <div class="skills__group">

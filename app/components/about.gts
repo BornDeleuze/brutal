@@ -11,7 +11,12 @@ class AccordionItem extends Component {
 
   <template>
     <div class="accordion__item {{if this.isOpen 'accordion__item--open'}}">
-      <button type="button" class="accordion__trigger" {{on 'click' this.toggle}}>
+      <button
+        type="button"
+        class="accordion__trigger"
+        aria-expanded={{this.isOpen}}
+        {{on 'click' this.toggle}}
+      >
         <span class="accordion__title">{{yield to="title"}}</span>
         <span class="accordion__icon" aria-hidden="true">{{if this.isOpen '−' '+'}}</span>
       </button>
@@ -26,14 +31,14 @@ export default class About extends Component {
   <template>
     <section class="section" id="about">
       <div class="section__inner">
-        <p class="label">About</p>
+        <p class="label">About · Engineer & Photographer</p>
         <div class="about">
 
           <div class="about__left">
-            <h2 class="about__heading">Systems that<br>serve people.</h2>
+            <h2 class="about__heading">Work made<br>to serve people.</h2>
             <p class="about__intro">
-              I build accessible, secure frontend applications — the kind that hold up
-              in production and actually work for the people using them.
+              My practice moves between software and photography: both are ways of observing
+              systems, making decisions, and helping people find their place within them.
             </p>
           </div>
 
@@ -45,16 +50,14 @@ export default class About extends Component {
                 <:body>
                   <div>
                     <p>
-                      At Marsh McLennan Agency I worked inside large-scale, regulated systems;
-                      building and maintaining secure, accessible interfaces with Ember.js,
-                      integrating authenticated APIs, and contributing to shared component
-                      libraries across teams. I learned early that frontend work in serious
-                      organizations is about reliability as much as it is about shipping.
+                      At Marsh McLennan Agency, I worked inside regulated systems:
+                      building Ember interfaces, integrating authenticated APIs, and
+                      contributing to shared component libraries.
                     </p>
                     <p>
-                      Since then, freelancing has meant owning features end to end: scoping
-                      with stakeholders, building authenticated dashboards in React and
-                      TypeScript, and delivering things that real users depend on.
+                      Since then, freelance work has ranged from interface design to
+                      React and TypeScript applications, with close attention to craft
+                      and real-world use.
                     </p>
                   </div>
                 </:body>
@@ -65,47 +68,31 @@ export default class About extends Component {
                 <:body>
                   <div>
                     <p>
-                      Accessibility isn't an afterthought for me, it's a design constraint
-                      I work with from the start. WCAG compliance, semantic HTML, clear
-                      information architecture. I think the best software is the kind that
-                      gets out of the way and lets people do what they came to do.
+                      Accessibility is a design constraint, not a final check:
+                      semantic structure, clear language, and interfaces that leave
+                      people with their dignity and attention.
                     </p>
                     <p>
-                      I'm drawn to human-focused work: tools that help communities, and projects
-                      that are trying to do something harder than just grow. I want to create tools
-                      that serve that kind of purpose.
+                      I’m drawn to work with practical purpose — tools, communities,
+                      and projects shaped by necessity rather than spectacle.
                     </p>
                   </div>
                 </:body>
               </AccordionItem>
 
               <AccordionItem>
-                <:title>Before software</:title>
+                <:title>Elsewhere</:title>
                 <:body>
                   <div>
                     <p>
-                      I studied art, philosophy, and literature at The Evergreen State College,
-                       with a focus on visual thinking, narrative, and how people make meaning
-                        from systems. Alongside that work, I developed a long-running photography practice 
-                        ; learning to observe closely, compose intentionally, and communicate ideas without 
-                        over-explaining.
+                      Art, philosophy, and literature taught me to work with systems of meaning.
+                      I later developed that practice through photography: observe closely,
+                      compose intentionally, and leave room for the subject.
                     </p>
                     <p>
-                      After school, I spent years working in music, sailing, and carpentry. Those 
-                      fields taught me to design through constraints: to plan carefully, iterate 
-                      in real time, and build things meant to be used, repaired, and lived with. 
-                      Carpentry in particular shaped my sense of proportion, material honesty, 
-                      and the value of details that disappear into the whole.
-                    </p>
-                    <p>
-                      I later co-founded the Gray Coast Guildhall, a collectively run arts space in 
-                      Quilcene, Washington. I’m still actively involved.
-                    </p>
-                    <p>
-                      Across all of this, the through-line has been the same: thoughtful design in 
-                      service of real people. These experiences shape how I approach UX and frontend 
-                      work today; prioritizing clarity, durability, collaboration, and systems that 
-                      age well over time.
+                      Years in music, sailing, carpentry, and the Gray Coast Guildhall taught
+                      me to work within constraints and build for use. That spirit carries
+                      into software: clarity, proportion, collaboration, and systems that age well.
                     </p>
                   </div>
                 </:body>

@@ -6,12 +6,12 @@ export default class Availability extends Component {
       <div class="section__inner">
         <div class="availability__inner">
           <div>
-            <span class="availability__status">Available now</span>
-            <h2 class="availability__heading">Looking<br>for work.</h2>
+            <span class="availability__status">Inquiries open</span>
+            <h2 class="availability__heading">Open to<br>collaboration.</h2>
           </div>
           <div class="availability__body">
-            <p>I'm currently looking for a frontend role on a team that values collaboration, accessibility, and thoughtful engineering.</p>
-            <p>Open to remote or hybrid roles.</p>
+            <p>Available for software roles, independent projects, and photography commissions.</p>
+            <p>Remote or hybrid.</p>
           </div>
         </div>
       </div>
