@@ -9,31 +9,38 @@ export default class Skills extends Component {
         <div class="skills__grid">
 
           <div class="skills__group">
-            <h3 class="skills__group__title">Frontend</h3>
+            <h3 class="skills__group__title">Software</h3>
             <ul class="skills__group__list">
               <li class="skills__group__item">Ember.js, React</li>
-              <li class="skills__group__item">JavaScript (ES6+), TypeScript</li>
-              <li class="skills__group__item">HTML, CSS / SCSS</li>
+              <li class="skills__group__item">TypeScript</li>
               <li class="skills__group__item">Accessibility (WCAG 2.1 AA)</li>
             </ul>
           </div>
 
           <div class="skills__group">
-            <h3 class="skills__group__title">State & Data</h3>
+            <h3 class="skills__group__title">Design</h3>
             <ul class="skills__group__list">
-              <li class="skills__group__item">Client-side state management</li>
-              <li class="skills__group__item">REST APIs</li>
-              <li class="skills__group__item">Async patterns</li>
+              <li class="skills__group__item">Interface design</li>
+              <li class="skills__group__item">Design systems</li>
+              <li class="skills__group__item">Usability</li>
             </ul>
           </div>
 
           <div class="skills__group">
-            <h3 class="skills__group__title">Tooling</h3>
+            <h3 class="skills__group__title">Systems</h3>
             <ul class="skills__group__list">
-              <li class="skills__group__item">Git & GitHub</li>
-              <li class="skills__group__item">pnpm, Vite</li>
-              <li class="skills__group__item">Node.js</li>
-              <li class="skills__group__item">SQLite</li>
+              <li class="skills__group__item">REST APIs</li>
+              <li class="skills__group__item">Self-hosted servers</li>
+              <li class="skills__group__item">Docker, Git</li>
+            </ul>
+          </div>
+
+          <div class="skills__group">
+            <h3 class="skills__group__title">Photography</h3>
+            <ul class="skills__group__list">
+              <li class="skills__group__item">Environmental photography</li>
+              <li class="skills__group__item">Marketing and editorial</li>
+              <li class="skills__group__item">Film, digital, Lightroom</li>
             </ul>
           </div>
 

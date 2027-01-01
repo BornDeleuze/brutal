@@ -46,11 +46,11 @@ export default class SelectedWork extends Component {
               target="_blank" 
               rel="noopener noreferrer"
               class="selected-work__item__link"
-              aria-label="Visit Chopping game"
+              aria-label="Visit the OrcaSound project"
             >
               <div class="selected-work__item__content">
-                <h3 class="selected-work__item__title">Chopping</h3>
-                <p class="selected-work__item__desc">A browser game exploring motion and entity-based state. Built on canvas in vanilla JS with a rails backend.</p>
+                <h3 class="selected-work__item__title">OrcaSound</h3>
+                <p class="selected-work__item__desc">An open-source project for education and awareness around the killer whales of the Salish Sea</p>
               </div>
               <span class="selected-work__item__arrow" aria-hidden="true">↗</span>
             </a>
